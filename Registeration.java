@@ -34,6 +34,7 @@ public class Registeration {
 		wd.findElement(By.id("submitbtn")).click();
 		Thread.sleep(10000);
 		wd.findElement(By.id("Button1")).click();
+		Thread.sleep(5000);
 	}
 
 }
